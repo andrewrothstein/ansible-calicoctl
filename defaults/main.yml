@@ -1,6 +1,6 @@
 ---
 # defaults file for calicoctl
-calicoctl_ver: 3.31.2
+calicoctl_ver: 3.33.1
 calicoctl_mirror: https://github.com/projectcalico/calico/releases/download
 calicoctl_arch_map:
   aarch64: arm64
@@ -612,3 +612,183 @@ calicoctl_checksums:
     linux-s390x: sha256:9c6593fcf11770ce5b1af006a78536e7e24eb5000eb7f6f8307f0bcaa9f82495
     # https://github.com/projectcalico/calico/releases/download/v3.31.2/calicoctl-windows-amd64.exe
     windows-amd64: sha256:57063a179bb256568c06431296d82f40fb2cb0d6519b5e9fc06ef561e3925309
+  '3.31.3':
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-darwin-amd64
+    darwin-amd64: sha256:77bc34eaaf7f9927aab0fd02f7e5271a1581628f1043bd876f2de24c0c698d93
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-darwin-arm64
+    darwin-arm64: sha256:ef5a0472e73177ffe162dcd329308e28754d03f9393b67a300eca785520b756b
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-linux-amd64
+    linux-amd64: sha256:dc920efee0045d352780c73cfdd3f6fbd6eab9fdb0675897095c755715a8fc8d
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-linux-arm64
+    linux-arm64: sha256:3cb41949679c963ac42a39c30024b225b53485985b9fb7f1eb6177e86a0ec564
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:d7682534cee144c72eeb363798f750f8c44e40dac1ddc20a85b3e10dd164b2cf
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-linux-s390x
+    linux-s390x: sha256:d092d754794162a164c61d56b2b7db9a23979eea4513829b5440c1a6659696bd
+    # https://github.com/projectcalico/calico/releases/download/v3.31.3/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:26585b9ae2032634e4cb1934f592078d96f9e7d0fa3e0f0424ee46a53532a1aa
+  '3.31.4':
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-darwin-amd64
+    darwin-amd64: sha256:d6653f2c50b8dc2f30a2858746c98b63e6c952b808031fdf0a53f83430d88e55
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-darwin-arm64
+    darwin-arm64: sha256:0991aff5181bb988fa109c36a3d6690f42001a4c43b4ae5d516218d049789e67
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-linux-amd64
+    linux-amd64: sha256:f3a3fe9a7452844be851ca3f804fd616b7df06de741dd40b35331d4503bef76e
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-linux-arm64
+    linux-arm64: sha256:460af7c6dd1b34d0c0f3a3d036ccd0e4d71bd505bb28cbb90aac918232fb2cf2
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:5a89e5bea3ddb83ce311c7f149b755889e82d50c5db5987dc48b264e7637faa2
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-linux-s390x
+    linux-s390x: sha256:eb9da08adda83377b82f6cf234ffb5148876db2241d1f435faddbdc57a149357
+    # https://github.com/projectcalico/calico/releases/download/v3.31.4/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:4813bc86cf085a6ddcf59f0d575f7616d71f37f67638708e598c5c41f65cd5d1
+  '3.31.5':
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-darwin-amd64
+    darwin-amd64: sha256:dafb4e6f89a07f4fa6f0243625b53458082a1fb332e3254da5303e4511211d7e
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-darwin-arm64
+    darwin-arm64: sha256:331aad7fdc9957c2d886d4770ec81ed0b70b289e55ae9a0f89a58bdba7ecda87
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-linux-amd64
+    linux-amd64: sha256:d1dd3a3fb2f5640987eab589dc1dcb03c47c11b32bc19a65c45c39421cd887d2
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-linux-arm64
+    linux-arm64: sha256:8d9dbdba4a41e490238f01223a768df1858cc19e563562b314489657d1eb5eef
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:6592de001ec48307c805d00a678f54674473cddd64cf946e34fc644ef2e5f537
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-linux-s390x
+    linux-s390x: sha256:10a34d970edccb14f943b1f83c3f4e03adb25554afec7f04154980bf137dcbe6
+    # https://github.com/projectcalico/calico/releases/download/v3.31.5/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:4f228251148a61a6cd77fb6586127bce00d22a8bffd92dcec8e6e730c6827153
+  '3.31.6':
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-darwin-amd64
+    darwin-amd64: sha256:67fb86b4129a0ea4c1f5bec70c875641866c713498043fd1ad5e786f21e2efe9
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-darwin-arm64
+    darwin-arm64: sha256:b1b6fe6aa975f24db091d4c6a7a6a935b42f4934d3c9bdcc6f2234ba2c2e37ea
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-linux-amd64
+    linux-amd64: sha256:45feb54e37713741b095afdc84a354238284b9060b7efd29c5ccb8f5c248f02f
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-linux-arm64
+    linux-arm64: sha256:3d4908f9ea98f1d9cc122ff1408f0932e2546b47eb1f9bb3acdfaa4f504ec963
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:9576f5ace9da03bcbf4509f157fb0015f35eb8d47ac1b77f9be712a076b8f30f
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-linux-s390x
+    linux-s390x: sha256:606a1fa38b2f3bce810d8e05a6f68e9a9221610fa901a11176e191994113d192
+    # https://github.com/projectcalico/calico/releases/download/v3.31.6/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:38e86081eb705c5d080158ed8a3ca85a2825cd7e4f50819c8dbac0d59d585d06
+  '3.31.7':
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-darwin-amd64
+    darwin-amd64: sha256:1752e3340a138b1ddb115f584e65a532ae08bbc60e0035497ae7fe37aee71b5c
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-darwin-arm64
+    darwin-arm64: sha256:fc53c7303ba0b75bd6d16be0d96b06def16573c5c2b1cc46dd2d600291b375ce
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-linux-amd64
+    linux-amd64: sha256:1b91928adc39861ba5e04d8d15c4ce489731269b07a8e7444c0fdf677f041113
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-linux-arm64
+    linux-arm64: sha256:d7adff41398cb77b97451bf238022376382725ff231228f78b3ebc35d9fb9fda
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:a7b4665a1a9fbaffc9e39b75185d20da32f181e9149abe494c86d6087b854213
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-linux-s390x
+    linux-s390x: sha256:9f962797443df8b6cd8cf410443bbd74547c27a10d51f368d490ed63291620f7
+    # https://github.com/projectcalico/calico/releases/download/v3.31.7/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:30634bc85e7d4d0e93a9e273a3cfab6cda272ce93be3ebcdadec2f68efc07cc1
+  '3.32.0':
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-darwin-amd64
+    darwin-amd64: sha256:baa755c4238274ceda8222f10881370f51cb1b4136dc1a5a079006390012a9f8
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-darwin-arm64
+    darwin-arm64: sha256:c2331abf2e9a582d8ce3192e067a5ba50fcc43d4fbdf179eb1cdf5b6d234421c
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-linux-amd64
+    linux-amd64: sha256:4c9ce30bfad78a37b36ad4a67545a0258938f0fbcb5465cc5ababe48861cad41
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-linux-arm64
+    linux-arm64: sha256:aeaebc14dde5e60c04441f0afa2bb3042eeee026dcce3dc94f5b8808ec696819
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:af5614faaffe461ff4fe09a34b47e79b405d0b0c5af5ebe02222be2ee13b9cc5
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-linux-s390x
+    linux-s390x: sha256:c15efc2983a996ae1504ad0c4b593d1aa5a976c6ad464afdd5c491631e592672
+    # https://github.com/projectcalico/calico/releases/download/v3.32.0/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:cd8d23088925a660291f69576ef86e0692dd063a08e1acd65a31988d66a2b614
+  '3.32.1':
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-darwin-amd64
+    darwin-amd64: sha256:f6ba651021e7a5341d3572cdbdc9770e48792d52aea1a2d6e910a3ae90c8113d
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-darwin-arm64
+    darwin-arm64: sha256:b8dd2c2171f045775331496e5ee5a5347d7a3ab5415e8b6ace762cb0fc56878b
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-linux-amd64
+    linux-amd64: sha256:3a2386c160174c8b462ca624f382ad5d64b3de9aee3a8065d509a6bcba6eecc0
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-linux-arm64
+    linux-arm64: sha256:5135a6597a496689fc49ac91e83278609737dd499a7b00811a391e116f4ca13d
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:594aca82317c5835c471ee7d49538d5cc225108272eada3ce9351668fe45923c
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-linux-s390x
+    linux-s390x: sha256:faff6b34a7fe9ae425816e06325dd15fe7534fdda03a2be98bbeb95b178cbf62
+    # https://github.com/projectcalico/calico/releases/download/v3.32.1/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:185f86a1b94e9a0df1e3bf0e612174d94ce26295b0b1a59088b9a7711edafdd3
+  '3.32.2':
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-darwin-amd64
+    darwin-amd64: sha256:185aad9fb321aa359e5e82c874f7348aeed8317c0d1d77f1b6fbc21ac89c1471
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-darwin-arm64
+    darwin-arm64: sha256:5c5b75cdd936d950b37059a7b93b44839c700e9ad6d0bdb7a67434465115e506
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-linux-amd64
+    linux-amd64: sha256:fd2ebfc94e63ed34e924cbb8dcdcf3ffc8b264098e58d87069abd46ada2e103a
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-linux-arm64
+    linux-arm64: sha256:9235f55386cfd96e2f55393e997efec7768049cf2379a8dffa07e724890a4691
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:a63ddf4077f0b1d96aaa4ed7e395a4574d287f72a7531a0f2dac5b7c4798baf6
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-linux-s390x
+    linux-s390x: sha256:f83b1c99a58f5523a5e2e660e578e35938e032c2de1fce0c925f4bf1ea09a773
+    # https://github.com/projectcalico/calico/releases/download/v3.32.2/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:6e2eb67693c19262dbbb677a0c07ecceee4d74b1f129387ba9d122d078b11e1a
+  '3.32.3':
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-darwin-amd64
+    darwin-amd64: sha256:e1b465330377d41ef4b1a97dc4c8c58dcf49a62298611e2fa364544db7f5c49f
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-darwin-arm64
+    darwin-arm64: sha256:29b16adeaaac3597a922d4be665c225db5d26dbd1bd242f801db2664bb5fac72
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-linux-amd64
+    linux-amd64: sha256:27d2d8eda6ef9e0bdc83bd93a9e01b2bfa985c42b46a22c5c330d8bc8c3ff31b
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-linux-arm64
+    linux-arm64: sha256:206a5eca9f9c0cf8c1785d182dbc50a4ad8146b3e27f8d2f723ba7dfee44c4bc
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:14384505b08840635c4d7fc36484e34bec9abed50a0af4ce06cc428aaf9559d6
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-linux-s390x
+    linux-s390x: sha256:1d0a58e6350b81b0c2c734cee73d995aa804a02c69a6a8129d45134c14cd0947
+    # https://github.com/projectcalico/calico/releases/download/v3.32.3/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:dbaa33e6eeb446faefce2569c151527bc9088653acaff4311294ea264bb66352
+  '3.32.4':
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-darwin-amd64
+    darwin-amd64: sha256:2a30effca4d03c613a37569f4ba5f288ffe36863fdfc62a874023d61585a7db0
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-darwin-arm64
+    darwin-arm64: sha256:8dd6285665acd4da70b7f617aada4fd1605a6705b278580a22ad7b7b2ab7deb8
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-linux-amd64
+    linux-amd64: sha256:4dd81052745b0358d29505d3759bf5e83b0cb0e606de70760072e3edb6084d4e
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-linux-arm64
+    linux-arm64: sha256:d47a6cf375f59241ea8bc9691ebdc3d7b2e5b4288a391f1ef86021f9585ebec9
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:07658a1e62602b20531016f79a98eaf5424c0a1b8dea737dda5d63a7d8128f31
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-linux-s390x
+    linux-s390x: sha256:bb3b0f6f370135474bb65203e11ffd672744013454d7d79e8baf3405ad3a1511
+    # https://github.com/projectcalico/calico/releases/download/v3.32.4/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:5627a17fdedb811378e44873447f7f5a4fe41ae69f689843e8e512619d7b9306
+  '3.33.0':
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-darwin-amd64
+    darwin-amd64: sha256:00c652893f78027e71ca5d686ef98ac0dd9df92588973bdddd380de8b230e802
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-darwin-arm64
+    darwin-arm64: sha256:d86d01aa560747db6c32b4ad388393cf197ccf45a3412a57f7727140679c845b
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-linux-amd64
+    linux-amd64: sha256:dcc97928356bccb3ddb8d036adbdbdb6a3c3e3d5ff70d38878f1053f7ca89f8a
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-linux-arm64
+    linux-arm64: sha256:8d22c77d8296e28fba2098c92b17b20497d67424282e3c4d374f71b6249543e8
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:0d4dbb6fc734807e334d63809f5a16e7376b46219394c8992708abd7e3ebf26a
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-linux-s390x
+    linux-s390x: sha256:c096029eecb836fe6e88e0d438e414958daed3b2572550991fbbca3f5be4d7b9
+    # https://github.com/projectcalico/calico/releases/download/v3.33.0/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:05401e2a06b275e28a21e8c79300b34ef0aead3bcde2fc8a3ad6977042cc18ba
+  '3.33.1':
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-darwin-amd64
+    darwin-amd64: sha256:6857e1ce4a878d8536bbd784389101d47f9ab227b19b3704bf2f6704d24cc786
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-darwin-arm64
+    darwin-arm64: sha256:35c956580658d4c9601ec2748f3e5cae7ee62be319c19800a8b0060e3c520c94
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-linux-amd64
+    linux-amd64: sha256:e62f41d354061c78d8099c61fca9efb675228df153ecc14dc90e896a215528ac
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-linux-arm64
+    linux-arm64: sha256:9bbad53d92c719334bdc75a3574787d1c8e4a8a09ae2b55a6e6a89cec9059f41
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-linux-ppc64le
+    linux-ppc64le: sha256:19aae41b278a35616d7136850649407646adfdc9280b6340b9cfdbe39ef39601
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-linux-s390x
+    linux-s390x: sha256:56d63aaeb6d5885f48e2d65e44ea2748d42b2282e0a370fb0645c997371b1e40
+    # https://github.com/projectcalico/calico/releases/download/v3.33.1/calicoctl-windows-amd64.exe
+    windows-amd64: sha256:a934c92c43d3deac6fc67eadc26b5b9a4289479b6d9552ec4e710d58c86797c5
